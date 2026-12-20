@@ -79,7 +79,7 @@
     var max = document.documentElement.scrollHeight - window.innerHeight;
     var p = max > 0 ? Math.min(1, window.scrollY / max) : 0;
     fill.style.width = (p * 100) + '%';
-    dot.style.left = (p * 100) + '%';
+    dot.style.left = 'calc(' + (p * 100) + '% + ' + (5 - p * 10) + 'px)';
   }
 
   window.addEventListener('scroll', progress, { passive: true });
