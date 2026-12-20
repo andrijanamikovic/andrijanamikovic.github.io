@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@300..800&family=Instrument+Sans:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/css/style.css?v=6" />
+<link rel="stylesheet" href="assets/css/style.css?v=11" />
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -43,6 +43,14 @@
 <main>
   <section class="hero">
     <div class="name">
+      <svg class="lines" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <path id="road" class="bed" d="M-30 420 C 200 420 280 350 500 360 S 780 430 1000 385 S 1240 330 1470 350" />
+        <path class="centre" d="M-30 420 C 200 420 280 350 500 360 S 780 430 1000 385 S 1240 330 1470 350" />
+        <path class="trip" d="M-30 420 C 200 420 280 350 500 360 S 780 430 1000 385 S 1240 330 1470 350" />
+        <circle class="pin-ring" cx="1000" cy="385" r="13" />
+        <circle class="pin" cx="1000" cy="385" r="5" />
+        <circle class="car" r="6"><animateMotion dur="14s" begin="3s" repeatCount="indefinite" rotate="auto"><mpath href="#road" /></animateMotion></circle>
+      </svg>
       <div class="wrap"><h1><span>Andrijana</span><span>Miković</span></h1></div>
       <span class="cursor-line x"></span><span class="cursor-line y"></span><span class="readout" aria-hidden="true"></span>
       <span class="ticks" aria-hidden="true">44.8176° N / 20.4633° E</span>
@@ -108,22 +116,22 @@
       <div class="industries">
         <div>
           <span class="line e paint"></span>
-          <h3>Electricity distribution</h3>
+          <h3>Electricity</h3>
           <p>Custom widgets, backend logic and tools built for an electricity distribution company.</p>
         </div>
         <div>
           <span class="line s paint"></span>
-          <h3>Sewerage networks</h3>
+          <h3>Sewerage</h3>
           <p>A dedicated module for the network. I built feature identification and the table of contents, wrote Java backend logic, and fixed map loading.</p>
         </div>
         <div>
           <span class="line t paint"></span>
-          <h3>Telecommunications</h3>
+          <h3>Telecom</h3>
           <p>A Python geoprocessing tool for server-side data export, which I&rsquo;m now turning into a universal, ArcPy-only tool any deployment can use.</p>
         </div>
         <div>
           <span class="line o paint"></span>
-          <h3>Oil industry</h3>
+          <h3>Oil</h3>
           <p>Deployment, database migration and production support on the client&rsquo;s own servers.</p>
         </div>
       </div>

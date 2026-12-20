@@ -43,3 +43,58 @@
   });
   hero.addEventListener('mouseleave', function () { hero.classList.remove('live'); });
 })();
+
+// Header route: scroll progress drawn as a road, with a tick for each section.
+(function () {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  document.documentElement.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) {
+    var car = document.querySelector('.lines .car');
+    if (car) car.remove();
+  }
+
+  var route = document.createElement('div');
+  route.className = 'route';
+  route.setAttribute('aria-hidden', 'true');
+  route.innerHTML = '<span class="fill"></span><span class="dot"></span>';
+  header.appendChild(route);
+  var fill = route.firstChild, dot = route.lastChild;
+
+  function ticks() {
+    route.querySelectorAll('.wp').forEach(function (n) { n.remove(); });
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    if (max <= 0) return;
+    document.querySelectorAll('main .section').forEach(function (s) {
+      var pct = Math.min(100, s.offsetTop / max * 100);
+      var t = document.createElement('span');
+      t.className = 'wp';
+      t.style.left = pct + '%';
+      route.appendChild(t);
+    });
+  }
+
+  function progress() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var p = max > 0 ? Math.min(1, window.scrollY / max) : 0;
+    fill.style.width = (p * 100) + '%';
+    dot.style.left = (p * 100) + '%';
+  }
+
+  window.addEventListener('scroll', progress, { passive: true });
+  window.addEventListener('resize', function () { ticks(); progress(); });
+  window.addEventListener('load', function () { ticks(); progress(); });
+  ticks(); progress();
+
+  // Section dividers draw in as they come into view.
+  var secs = document.querySelectorAll('.section');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    secs.forEach(function (s) { io.observe(s); });
+  } else {
+    secs.forEach(function (s) { s.classList.add('in'); });
+  }
+})();
