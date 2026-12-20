@@ -23,7 +23,7 @@ I hold an M.Sc. in Software Engineering and a B.Sc. in Computer Engineering & In
 
 A static portfolio site: a home page with selected work, tech stack and projects, an experience timeline, an education page, and a CV page with a downloadable PDF.
 
-**Stack:** plain HTML, CSS and JavaScript with no build step. Dark theme built on CSS custom properties, Google Fonts (Inter and JetBrains Mono), Font Awesome icons, and a small vanilla JS script for the mobile nav and scroll-reveal animations.
+**Stack:** plain HTML, CSS and JavaScript with no build step. A greyscale, technical-drawing look: Martian Mono and Instrument Sans from Google Fonts, a graticule background, and a small vanilla JS script for the mobile menu and the hero crosshair.
 
 To run it locally, serve the folder with any static server, for example:
 
@@ -40,9 +40,8 @@ Portfolio/
 ├── education.html        # Education
 ├── cv.html               # CV page with downloadable PDF
 ├── assets/
-│   ├── css/style.css     # Design system (dark theme, components)
-│   ├── js/app.js         # Nav toggle and scroll-reveal
-│   ├── webfonts/         # Font Awesome fonts
+│   ├── css/style.css     # All styles
+│   ├── js/app.js         # Mobile menu toggle
 │   └── AndrijanaMikovicCV.pdf
 ├── CV/                   # CV source (Word) and PDF
 └── images/
@@ -52,8 +51,7 @@ Portfolio/
 
 - The site first started from the "Massively" template by [HTML5 UP](https://html5up.net). It has since been rewritten from scratch, and no template code remains.
 - Redesigned and updated with help from Claude (Anthropic's AI assistant).
-- Icons: [Font Awesome Free](https://fontawesome.com) (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT).
-- Fonts: [Inter](https://rsms.me/inter/) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/) via Google Fonts (SIL OFL 1.1).
+- Fonts: [Martian Mono](https://fonts.google.com/specimen/Martian+Mono) and [Instrument Sans](https://fonts.google.com/specimen/Instrument+Sans) via Google Fonts (SIL OFL 1.1).
 
 ## License
 
