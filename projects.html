@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Projects: Andrijana Miković</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Projects by Andrijana Miković: local AI chat, automation tools, data analysis, compilers, operating systems and web apps." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Projects: Andrijana Miković" />
+<meta property="og:description" content="Projects by Andrijana Miković: local AI chat, automation tools, data analysis, compilers, operating systems and web apps." />
+<meta property="og:url" content="https://andrijanamikovic.github.io/projects.html" />
+<meta property="og:image" content="https://andrijanamikovic.github.io/images/cv.jpg" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%236419ff'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='15' font-weight='700' fill='white'%3EAM%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://api.fontshare.com" />
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&f[]=clash-display@600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css?v=19" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <a href="index.html" class="wordmark"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#fff"/><text x="16" y="22" text-anchor="middle" font-family="Satoshi,Arial" font-size="15" font-weight="700" fill="#000">AM</text></svg> Andrijana Miković</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="about.html">About</a>
+          <ul class="dropdown">
+            <li><a href="about.html"><strong>About me</strong><small>Who I am and how I work</small></a></li>
+            <li><a href="education.html"><strong>Education</strong><small>ETF, Petnica and before</small></a></li>
+          </ul>
+        </li>
+      </ul>
+      <div class="nav-actions">
+        <a href="mailto:andrijana.mikovic00@gmail.com">Contact me</a>
+        <a href="https://github.com/andrijanamikovic">GitHub</a>
+        <a class="btn blue" href="cv.html">My CV</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="page-head glow"><div class="wrap"><h1 class="page-title">Projects</h1><p class="lede">Recent side projects first, then coursework, research and hackathon work. Code is on <a href="https://github.com/andrijanamikovic">GitHub</a>.</p></div></div>
+<section class="section"><div class="wrap">
+  <h2>Recent</h2>
+  <div class="shots mates"><figure class="shot"><img src="images/housemate.jpg" alt="Housemate in dark mode: a friendly house robot, suggested questions and a message box" width="1916" height="906" loading="lazy" /><figcaption>Housemate, a private chat for local models.</figcaption></figure><figure class="shot"><img src="images/housemate-brains.jpg" alt="Housemate model page: detected hardware and the best local models for this computer" width="1913" height="903" loading="lazy" /><figcaption>It recommends models that fit your hardware.</figcaption></figure></div>
+  <div class="tiles"><article class="tile"><h3><a href="https://github.com/andrijanamikovic/Housemate">Housemate</a></h3><p>Private web chat for local models running on Ollama.</p><p class="built">JavaScript, Python, Docker</p></article><article class="tile"><h3><a href="https://github.com/andrijanamikovic/SpotifyPlaylistMaker">SpotifyPlaylistMaker</a></h3><p>Keeps a podcast playlist fresh by topic and language, with a local settings page. Built with Claude.</p><p class="built">Python, OAuth</p></article><article class="tile"><h3><a href="https://github.com/andrijanamikovic/CourseRadar">CourseRadar</a></h3><p>Ranks online courses against a skills profile and opens a dashboard. Built with Claude.</p><p class="built">Python, PowerShell</p></article><article class="tile"><h3><a href="https://github.com/andrijanamikovic/langchain-genai-projects">Generative AI notebooks</a></h3><p>Experiments from my current course, across several model providers.</p><p class="built">Python, Jupyter</p></article></div>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2>Repo Sync: a tool I built for my workday</h2>
+  <p class="lede">It starts with my computer, fetches every two hours to keep conflicts small, reads Jira tickets and creates branches by our in-house rules.</p>
+  <div class="sync-shots"><figure class="shot"><div class="sync-app"><header><strong>Repo Sync</strong><span>Last sync 09:30, next in 2 hours</span></header><div class="repos"><div class="repo"><header><strong>web-app</strong><span class="pill ok">Up to date</span></header><div class="input"><code>main</code></div><div class="keys"><span class="key">Pull</span><span class="key">npm install</span></div><small>Up to date with origin/main.</small></div><div class="repo"><header><strong>api-service</strong><span class="pill ok">Up to date</span></header><div class="input"><code>feature/DEMO-214-export-filter</code></div><div class="keys"><span class="key">Pull</span><span class="key warn">npm install: package.json changed</span></div><small>3 commits behind main.</small></div><div class="repo"><header><strong>mobile-app</strong><span class="pill ok">Up to date</span></header><div class="input"><code>main</code></div><div class="keys"><span class="key">Pull</span><span class="key">npm install</span></div><small>Up to date with origin/main.</small></div></div></div><figcaption>Repositories: kept fresh, with a warning when dependencies change.</figcaption></figure><figure class="shot"><div class="sync-app"><header><strong>Tickets</strong><span class="key go">Create branch in selected repos</span></header><div class="scroll"><table><thead><tr><th>Repo</th><th>Branch</th><th>Jira</th><th>QA</th><th>vs base</th></tr></thead><tbody><tr><td>web-app</td><td><code>feature/DEMO-214-export-filter</code></td><td><span class="pill wait">Waiting for QA</span></td><td><span class="pill ok">on test</span></td><td><span class="pill info">1 behind</span></td></tr><tr><td>api-service</td><td><code>feature/DEMO-214-export-filter</code></td><td><span class="pill wait">Waiting for QA</span></td><td><span class="pill ok">on test</span></td><td><span class="pill info">3 behind</span></td></tr><tr><td>web-app</td><td><code>hotfix/DEMO-231-login-redirect</code></td><td><span class="pill ok">Done</span></td><td><span class="pill ok">approved</span></td><td><span class="pill info">0 behind</span></td></tr><tr><td>mobile-app</td><td><code>feature/DEMO-240-offline-mode</code></td><td><span class="pill info">In progress</span></td><td><span class="pill ok">not sent</span></td><td><span class="pill info">5 behind</span></td></tr></tbody></table></div></div><figcaption>Tickets: one click creates the branch in every repository that needs it.</figcaption></figure></div>
+  <p class="built">Examples drawn with made-up repositories and tickets.</p>
+</div></section>
+<section class="section" id="projects" style="border-bottom:0">
+    <div class="wrap split">
+      <div class="head">
+        <h2>Earlier projects</h2>
+        <p>Coursework, research and hackathon work from my studies. More on <a href="https://github.com/andrijanamikovic" target="_blank" rel="noopener">GitHub</a>.</p>
+      </div>
+      <div class="prose">
+        <div class="group">
+          <h3>Data, networks and machine learning</h3>
+          <article class="proj">
+            <time>Aug 2025</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/Master-rad" target="_blank" rel="noopener">Master's thesis: trends in world cinematography</a></h4>
+              <p>Collaboration networks of actors, directors and production companies across about 1.8 million IMDb titles from 2001 to 2024: centrality, community detection, clustering and assortativity. Data came from the TMDB API and Rotten Tomatoes scraping.</p>
+              <p class="built">Python, NetworkX, igraph, Gephi</p>
+            </div>
+            <figure class="plot"><img src="images/Trends%20in%20world%20cinematography.png" alt="Collaboration network graph of the film industry, coloured by community" loading="lazy" /></figure>
+          </article>
+          <article class="proj">
+            <time>Aug 2024</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/Analiza-naucne-produkcije" target="_blank" rel="noopener">Analysis of scientific production</a></h4>
+              <p>Social network analysis of scientific production in epidemiology and infectious diseases at the Faculty of Medicine, University of Belgrade. <a href="https://github.com/andrijanamikovic/Analiza-naucne-produkcije/blob/main/ASM_PZ2_2324.pdf" target="_blank" rel="noopener">Paper (Serbian)</a>.</p>
+              <p class="built">Python, NetworkX, Pandas, Gephi</p>
+            </div>
+            <figure class="plot"><img src="images/Analysis%20of%20scientific%20production.png" alt="Co-authorship network of Faculty of Medicine departments" loading="lazy" /></figure>
+          </article>
+          <article class="proj">
+            <time>Jan 2024</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/SIBP" target="_blank" rel="noopener">Spooky author identification</a></h4>
+              <p>An NLP problem from a past Kaggle competition: identifying a text&rsquo;s author with four classical ML algorithms and three neural network models. <a href="https://github.com/andrijanamikovic/SIBP/blob/main/SIBP_AndrijanaMikovic.pdf" target="_blank" rel="noopener">Paper (Serbian)</a>.</p>
+              <p class="built">Python, ML, NLP</p>
+            </div>
+            <figure><img src="images/spooky_thumb.jpg" alt="Portraits of Edgar Allan Poe, Mary Shelley and H. P. Lovecraft" loading="lazy" /></figure>
+          </article>
+          <article class="proj">
+            <time>Sep 2023</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/Diabetes-Prediction" target="_blank" rel="noopener">Diabetes detection</a></h4>
+              <p>Detection on 100,000 samples, handling class imbalance with under-sampling and ADASYN, classified with KNN, logistic regression and decision trees. <a href="https://github.com/andrijanamikovic/Diabetes-Prediction/blob/main/AndrijanaMikovic.pdf" target="_blank" rel="noopener">Paper (Serbian)</a>.</p>
+              <p class="built">Python, ML</p>
+            </div>
+            <figure><img src="images/diabetes.jpg" alt="Blood glucose meter and testing supplies" loading="lazy" /></figure>
+          </article>
+          <article class="proj">
+            <time>Jan 2023</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/Knn-algorithm-and-Linear-regression" target="_blank" rel="noopener">KNN and linear regression from scratch</a></h4>
+              <p>The k-nearest neighbours algorithm and linear regression trained with gradient descent, written without ML libraries.</p>
+              <p class="built">Python, ML</p>
+            </div>
+            
+          </article>
+          <article class="proj">
+            <time>2022&ndash;2023</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/FindCoins" target="_blank" rel="noopener">FindCoins: intelligent search agents</a></h4>
+              <p>A travelling-salesman-style puzzle in which agents use different search strategies to find the best route for collecting coins on a map, visualised with Pygame.</p>
+              <p class="built">Python, AI search</p>
+            </div>
+            
+          </article>
+          <article class="proj">
+            <time>Mar 2023</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/Pygame-shootemup" target="_blank" rel="noopener">Space shooter game</a></h4>
+              <p>A hyper-casual space shooter built in a hackathon under the theme &ldquo;choose one&rdquo;: different weapons and enemies to pick from.</p>
+              <p class="built">Python, Pygame</p>
+            </div>
+            <figure><img src="images/shootemUpGame.png" alt="Space shooter game screenshot" loading="lazy" /></figure>
+          <div class="wide"><figure class="shot"><img src="images/hackathon-2023.jpg" alt="A team of three working on laptops at a 2023 hackathon" width="1600" height="1066" loading="lazy" /><figcaption>At the 2023 hackathon.</figcaption></figure></div></article>
+        </div>
+        <div class="group">
+          <h3>Systems, compilers and security</h3>
+          <article class="proj">
+            <time>Feb 2024</time>
+            <div>
+              <h4><a href="https://github.com/danko-miladinovic/rbs2023-2024" target="_blank" rel="noopener">Christmas Gift Shop: security hardening</a></h4>
+              <p>Fixed security vulnerabilities in a Java web-shop application as a university assignment. My fork stays private per university policy, so the link goes to the original app.</p>
+              <p class="built">Java, Spring Boot, security</p>
+            </div>
+            
+          </article>
+          <article class="proj">
+            <time>Aug 2023</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/SS22-23" target="_blank" rel="noopener">Assembler, emulator and linker</a></h4>
+              <p>A system-programming toolchain in C++ for an abstract CPU architecture. <a href="https://github.com/andrijanamikovic/SS22-23/blob/main/01-ss-2022-2023-projekat-postavka-v1.3.pdf" target="_blank" rel="noopener">Spec (Serbian)</a>.</p>
+              <p class="built">C++, systems</p>
+            </div>
+            
+          </article>
+          <article class="proj">
+            <time>Aug 2023</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/MicroJava-Compiler" target="_blank" rel="noopener">Micro-Java compiler and linker</a></h4>
+              <p>A compiler for Micro-Java, using JFlex and CUP for lexical and syntactic analysis.</p>
+              <p class="built">Java, compilers</p>
+            </div>
+            
+          </article>
+          <article class="proj">
+            <time>2021&ndash;2022</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/OS1_2022" target="_blank" rel="noopener">Multi-threading kernel</a></h4>
+              <p>A thread management subsystem with time-sharing, context switching, threads and semaphores, for both x86 and RISC-V. <a href="https://github.com/andrijanamikovic/OS1_2022/blob/main/Projektni%20zadatak%202022%20v1.1.pdf" target="_blank" rel="noopener">Spec (Serbian)</a>.</p>
+              <p class="built">C++, OS kernel</p>
+            </div>
+            
+          </article>
+        </div>
+        <div class="group">
+          <h3>Web</h3>
+          <article class="proj">
+            <time>Jun 2024</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/CakeShop" target="_blank" rel="noopener">Cake shop web application</a></h4>
+              <p>A pastry-shop app with product catalogue, cart, orders, user accounts and authentication, plus admin pages for managing items and workers.</p>
+              <p class="built">Vue 3, Vuetify 3, Vuex, Vue Router, Firebase</p>
+            </div>
+            
+          </article>
+          <article class="proj">
+            <time>Sep 2022</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/PIA-2022" target="_blank" rel="noopener">Library web application</a></h4>
+              <p>An e-library with several user types, login, book search and borrowing.</p>
+              <p class="built">MEAN stack, MongoDB</p>
+            </div>
+            
+          </article>
+          <article class="proj">
+            <time>May 2022</time>
+            <div>
+              <h4><a href="https://zatamnjivanjekragujevac.com/" target="_blank" rel="noopener">Info website for KG Glass</a></h4>
+              <p>A small information site for a car window-tinting shop in Kragujevac.</p>
+              <p class="built">Web</p>
+            </div>
+            <figure><img src="images/kgGlass.png" alt="KG Glass website screenshot" loading="lazy" /></figure>
+          </article>
+        </div>
+        <div class="group">
+          <h3>Hardware</h3>
+          <article class="proj">
+            <time>Jan 2023</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/VLSI-P2-keyboard" target="_blank" rel="noopener">P2 keyboard in VHDL</a></h4>
+              <p>Synthesis and verification of a circuit that reads P2 keyboard codes on a Cyclone III FPGA board.</p>
+              <p class="built">VHDL, FPGA</p>
+            </div>
+            
+          </article>
+          <article class="proj">
+            <time>Nov 2021</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/ORT2" target="_blank" rel="noopener">Microprogrammed processor</a></h4>
+              <p>A processor with microprogrammed control (fetch, address, execute and interrupt microcode) designed in the Logisim simulator.</p>
+              <p class="built">Logisim, computer architecture</p>
+            </div>
+            
+          </article>
+          <article class="proj">
+            <time>Nov 2020</time>
+            <div>
+              <h4><a href="https://github.com/andrijanamikovic/EMGcar" target="_blank" rel="noopener">EMG car</a></h4>
+              <p>Calibration code for an EMG sensor that drives a toy car with muscle contractions.</p>
+              <p class="built">Arduino</p>
+            </div>
+            
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="inner">
+    <div class="foot-top">
+      <div class="foot-brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#fff"/><text x="16" y="22" text-anchor="middle" font-family="Satoshi,Arial" font-size="15" font-weight="700" fill="#000">AM</text></svg><div><strong>Andrijana Miković</strong>Full-stack software engineer</div></div>
+      <a class="btn blue" href="mailto:andrijana.mikovic00@gmail.com">Write to me</a>
+    </div>
+    <nav aria-label="Footer">
+      <div><h2>Site</h2><ul><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><a href="ai.html">AI</a></li><li><a href="about.html">About me</a></li></ul></div>
+      <div><h2>Background</h2><ul><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="cv.html">CV</a></li></ul></div>
+      <div><h2>Elsewhere</h2><ul><li><a href="https://github.com/andrijanamikovic">GitHub</a></li><li><a href="https://www.linkedin.com/in/andrijana-mikovic382/">LinkedIn</a></li></ul></div>
+      <div><h2>Contact</h2><ul><li><a href="mailto:andrijana.mikovic00@gmail.com">andrijana.mikovic00@gmail.com</a></li><li>Belgrade, Serbia</li></ul></div>
+    </nav>
+    <p>2026 &copy; Andrijana Miković.</p>
+  </div>
+</footer>
+<script src="assets/js/app.js?v=4"></script>
+</body>
+</html>

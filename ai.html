@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>AI work: Andrijana Miković</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="How Andrijana Miković uses AI: a self-hosted Llama configuration generator, workflow automation tools and public AI projects." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="AI work: Andrijana Miković" />
+<meta property="og:description" content="How Andrijana Miković uses AI: a self-hosted Llama configuration generator, workflow automation tools and public AI projects." />
+<meta property="og:url" content="https://andrijanamikovic.github.io/ai.html" />
+<meta property="og:image" content="https://andrijanamikovic.github.io/images/cv.jpg" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%236419ff'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='15' font-weight='700' fill='white'%3EAM%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://api.fontshare.com" />
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&f[]=clash-display@600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css?v=19" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <a href="index.html" class="wordmark"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#fff"/><text x="16" y="22" text-anchor="middle" font-family="Satoshi,Arial" font-size="15" font-weight="700" fill="#000">AM</text></svg> Andrijana Miković</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="ai.html" aria-current="page">AI</a></li>
+        <li><a href="about.html">About</a>
+          <ul class="dropdown">
+            <li><a href="about.html"><strong>About me</strong><small>Who I am and how I work</small></a></li>
+            <li><a href="education.html"><strong>Education</strong><small>ETF, Petnica and before</small></a></li>
+          </ul>
+        </li>
+      </ul>
+      <div class="nav-actions">
+        <a href="mailto:andrijana.mikovic00@gmail.com">Contact me</a>
+        <a href="https://github.com/andrijanamikovic">GitHub</a>
+        <a class="btn blue" href="cv.html">My CV</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="page-head glow"><div class="wrap"><h1 class="page-title">How I work with AI</h1><p class="lede">I use it daily, I have built it into a product, and I build tools around it. Here is what that looks like.</p></div></div>
+<section class="section"><div class="wrap">
+  <h2>Housemate: AI that stays on your computer</h2>
+  <p class="lede">A private web chat for local Ollama models, with streaming, image input, expiring chats and model suggestions that match your hardware.</p>
+  <div class="shots mates"><figure class="shot"><img src="images/housemate.jpg" alt="Housemate in dark mode: a friendly house robot, suggested questions and a message box" width="1916" height="906" loading="lazy" /><figcaption>Chat</figcaption></figure><figure class="shot"><img src="images/housemate-brains.jpg" alt="Housemate model page: detected hardware and the best local models for this computer" width="1913" height="903" loading="lazy" /><figcaption>Brains: which models this computer can run</figcaption></figure></div>
+  <div class="actions"><a class="btn" href="https://github.com/andrijanamikovic/Housemate">View on GitHub</a></div>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2>In the product: configuration from a few sentences</h2>
+  <p class="lede">The platform&rsquo;s configuration used to take about an hour to write by hand. I added a generator that runs on a self-hosted Llama model and brings it down to a few minutes, depending on the hardware.</p>
+  <ol class="steps">
+    <li><h3>Ask</h3><p>The user describes what they need in plain language.</p></li>
+    <li><h3>Frame</h3><p>The request is combined with a description of what a valid configuration looks like.</p></li>
+    <li><h3>Check</h3><p>The answer is validated, and most errors and unfinished sections that could break the application are fixed.</p></li>
+    <li><h3>Use</h3><p>The result lands in the configuration module, and the model stays self-hosted.</p></li>
+  </ol>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2>In my workday</h2>
+  <div class="story">
+    <p>I use AI on a daily basis and make tools that automate the dull parts of my work.</p>
+    <p>One example follows our git flow. It starts when my computer does, fetches every two hours so conflicts stay small, reads my Jira tickets with their categories and projects, and creates a correctly named branch with one click when I start on a ticket.</p>
+  </div>
+  <div class="sync-shots"><figure class="shot"><div class="sync-app"><header><strong>Repo Sync</strong><span>Last sync 09:30, next in 2 hours</span></header><div class="repos"><div class="repo"><header><strong>web-app</strong><span class="pill ok">Up to date</span></header><div class="input"><code>main</code></div><div class="keys"><span class="key">Pull</span><span class="key">npm install</span></div><small>Up to date with origin/main.</small></div><div class="repo"><header><strong>api-service</strong><span class="pill ok">Up to date</span></header><div class="input"><code>feature/DEMO-214-export-filter</code></div><div class="keys"><span class="key">Pull</span><span class="key warn">npm install: package.json changed</span></div><small>3 commits behind main.</small></div><div class="repo"><header><strong>mobile-app</strong><span class="pill ok">Up to date</span></header><div class="input"><code>main</code></div><div class="keys"><span class="key">Pull</span><span class="key">npm install</span></div><small>Up to date with origin/main.</small></div></div></div><figcaption>Repositories: kept fresh, with a warning when dependencies change.</figcaption></figure><figure class="shot"><div class="sync-app"><header><strong>Tickets</strong><span class="key go">Create branch in selected repos</span></header><div class="scroll"><table><thead><tr><th>Repo</th><th>Branch</th><th>Jira</th><th>QA</th><th>vs base</th></tr></thead><tbody><tr><td>web-app</td><td><code>feature/DEMO-214-export-filter</code></td><td><span class="pill wait">Waiting for QA</span></td><td><span class="pill ok">on test</span></td><td><span class="pill info">1 behind</span></td></tr><tr><td>api-service</td><td><code>feature/DEMO-214-export-filter</code></td><td><span class="pill wait">Waiting for QA</span></td><td><span class="pill ok">on test</span></td><td><span class="pill info">3 behind</span></td></tr><tr><td>web-app</td><td><code>hotfix/DEMO-231-login-redirect</code></td><td><span class="pill ok">Done</span></td><td><span class="pill ok">approved</span></td><td><span class="pill info">0 behind</span></td></tr><tr><td>mobile-app</td><td><code>feature/DEMO-240-offline-mode</code></td><td><span class="pill info">In progress</span></td><td><span class="pill ok">not sent</span></td><td><span class="pill info">5 behind</span></td></tr></tbody></table></div></div><figcaption>Tickets: one click creates the branch in every repository that needs it.</figcaption></figure></div>
+  <p class="built">Examples drawn with made-up repositories and tickets.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2>In the open</h2>
+  <div class="tiles"><article class="tile"><h3><a href="https://github.com/andrijanamikovic/Housemate">Housemate</a></h3><p>A private web chat for local Ollama models, with streaming, image input, expiring chats and hardware-aware model suggestions.</p><p class="built">JavaScript, Python, Docker</p></article><article class="tile"><h3><a href="https://github.com/andrijanamikovic/SpotifyPlaylistMaker">SpotifyPlaylistMaker</a></h3><p>Refills a private Spotify playlist with podcast episodes by topic and language. Built with Claude.</p><p class="built">Python</p></article><article class="tile"><h3><a href="https://github.com/andrijanamikovic/CourseRadar">CourseRadar</a></h3><p>Scores courses from several platforms against a personal skills profile. Built with Claude.</p><p class="built">Python</p></article><article class="tile"><h3><a href="https://github.com/andrijanamikovic/langchain-genai-projects">Generative AI notebooks</a></h3><p>A website-to-brochure generator, one client for several model providers, and local models with Ollama.</p><p class="built">Python, Jupyter</p></article></div>
+</div></section>
+<section class="section" style="border-bottom:0"><div class="wrap">
+  <h2>What I am learning now</h2>
+  <div class="story"><p>I am taking a course on <a href="https://www.udemy.com/course/generative-ai-mastery-langchain">generative AI with LangChain</a>. Before that, my studies covered classical machine learning, and I assisted in machine learning labs at ETF.</p></div>
+  <div class="actions"><a class="btn" href="mailto:andrijana.mikovic00@gmail.com">Talk to me about AI in your product</a></div>
+</div></section>
+</main>
+<footer class="foot">
+  <div class="inner">
+    <div class="foot-top">
+      <div class="foot-brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#fff"/><text x="16" y="22" text-anchor="middle" font-family="Satoshi,Arial" font-size="15" font-weight="700" fill="#000">AM</text></svg><div><strong>Andrijana Miković</strong>Full-stack software engineer</div></div>
+      <a class="btn blue" href="mailto:andrijana.mikovic00@gmail.com">Write to me</a>
+    </div>
+    <nav aria-label="Footer">
+      <div><h2>Site</h2><ul><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><a href="ai.html">AI</a></li><li><a href="about.html">About me</a></li></ul></div>
+      <div><h2>Background</h2><ul><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="cv.html">CV</a></li></ul></div>
+      <div><h2>Elsewhere</h2><ul><li><a href="https://github.com/andrijanamikovic">GitHub</a></li><li><a href="https://www.linkedin.com/in/andrijana-mikovic382/">LinkedIn</a></li></ul></div>
+      <div><h2>Contact</h2><ul><li><a href="mailto:andrijana.mikovic00@gmail.com">andrijana.mikovic00@gmail.com</a></li><li>Belgrade, Serbia</li></ul></div>
+    </nav>
+    <p>2026 &copy; Andrijana Miković.</p>
+  </div>
+</footer>
+<script src="assets/js/app.js?v=4"></script>
+</body>
+</html>

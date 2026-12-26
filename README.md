@@ -21,9 +21,9 @@ I hold an M.Sc. in Software Engineering and a B.Sc. in Computer Engineering & In
 
 ## About this website
 
-A static portfolio site: a home page with selected work, tech stack and projects, an experience timeline, an education page, and a CV page with a downloadable PDF.
+A static portfolio site: a home page, AI work, projects, about, experience, education and a CV page with a downloadable PDF.
 
-**Stack:** plain HTML, CSS and JavaScript with no build step. A greyscale, technical-drawing look: Martian Mono and Instrument Sans from Google Fonts, a graticule background, and a small vanilla JS script for the mobile menu and the hero crosshair.
+**Stack:** plain HTML, CSS and JavaScript with no build step. A dark, violet-glow design with Satoshi and Clash Display from Fontshare, and a small vanilla JS script for the header, mobile menu and hero prompt. The header and footer are repeated in each page, so change them in all seven.
 
 To run it locally, serve the folder with any static server, for example:
 
@@ -35,13 +35,16 @@ python -m http.server 8000
 
 ```
 Portfolio/
-├── index.html            # Home: selected work, tech stack, projects
+├── index.html            # Home: AI highlights, shipped work, services
+├── ai.html               # How I use AI
+├── projects.html         # Recent and earlier projects
+├── about.html            # About me and tech stack
 ├── experience.html       # Work experience timeline
 ├── education.html        # Education
 ├── cv.html               # CV page with downloadable PDF
 ├── assets/
 │   ├── css/style.css     # All styles
-│   ├── js/app.js         # Mobile menu toggle
+│   ├── js/app.js         # Header, menu and hero prompt
 │   └── AndrijanaMikovicCV.pdf
 ├── CV/                   # CV source (Word) and PDF
 └── images/
@@ -51,7 +54,8 @@ Portfolio/
 
 - The site first started from the "Massively" template by [HTML5 UP](https://html5up.net). It has since been rewritten from scratch, and no template code remains.
 - Redesigned and updated with help from Claude (Anthropic's AI assistant).
-- Fonts: [Martian Mono](https://fonts.google.com/specimen/Martian+Mono) and [Instrument Sans](https://fonts.google.com/specimen/Instrument+Sans) via Google Fonts (SIL OFL 1.1).
+- Layout inspired by the [Uizard](https://uizard.io/) home page.
+- Fonts: [Satoshi](https://www.fontshare.com/fonts/satoshi) and [Clash Display](https://www.fontshare.com/fonts/clash-display) via Fontshare.
 
 ## License
 

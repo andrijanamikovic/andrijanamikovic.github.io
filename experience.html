@@ -4,44 +4,46 @@
 <meta charset="utf-8" />
 <title>Experience: Andrijana Miković</title>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Andrijana Miković’s work experience: full-stack software engineer at GDi Solutions on an enterprise Web GIS platform, previously at Microsoft Development Center Serbia." />
+<meta name="description" content="Andrijana Miković’s work experience: GDi Solutions and Microsoft Development Center Serbia." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Experience: Andrijana Miković" />
-<meta property="og:description" content="Andrijana Miković’s work experience: full-stack software engineer at GDi Solutions on an enterprise Web GIS platform, previously at Microsoft Development Center Serbia." />
+<meta property="og:description" content="Andrijana Miković’s work experience: GDi Solutions and Microsoft Development Center Serbia." />
 <meta property="og:url" content="https://andrijanamikovic.github.io/experience.html" />
 <meta property="og:image" content="https://andrijanamikovic.github.io/images/cv.jpg" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23a3282c'/%3E%3Cpath d='M12 3v18M3 12h18' stroke='%23f6f6f5' stroke-width='2'/%3E%3Ccircle cx='12' cy='12' r='4' fill='none' stroke='%23f6f6f5' stroke-width='2'/%3E%3C/svg%3E" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@300..800&family=Instrument+Sans:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/css/style.css?v=13" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%236419ff'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='15' font-weight='700' fill='white'%3EAM%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://api.fontshare.com" />
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&f[]=clash-display@600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css?v=19" />
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <filter id="paint" x="-2%" y="-2%" width="104%" height="104%">
-    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4" result="n" />
-    <feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G" />
-  </filter>
-</svg>
-
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="wrap bar">
-    <a href="index.html" class="wordmark">
-      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5.5"/><path d="M12 1v7M12 16v7M1 12h7M16 12h7"/></svg>
-      Andrijana Miković
-    </a>
+  <div class="bar">
+    <a href="index.html" class="wordmark"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#fff"/><text x="16" y="22" text-anchor="middle" font-family="Satoshi,Arial" font-size="15" font-weight="700" fill="#000">AM</text></svg> Andrijana Miković</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="index.html">Work</a>
-      <a href="experience.html" aria-current="page">Experience</a>
-      <a href="education.html">Education</a>
-      <a href="cv.html">CV</a>
+      <ul class="nav-list">
+        <li><a href="experience.html" aria-current="page">Experience</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="about.html">About</a>
+          <ul class="dropdown">
+            <li><a href="about.html"><strong>About me</strong><small>Who I am and how I work</small></a></li>
+            <li><a href="education.html"><strong>Education</strong><small>ETF, Petnica and before</small></a></li>
+          </ul>
+        </li>
+      </ul>
+      <div class="nav-actions">
+        <a href="mailto:andrijana.mikovic00@gmail.com">Contact me</a>
+        <a href="https://github.com/andrijanamikovic">GitHub</a>
+        <a class="btn blue" href="cv.html">My CV</a>
+      </div>
     </nav>
   </div>
 </header>
+<main id="main">
 
-<main>
-  <div class="page-head">
+  <div class="page-head glow">
     <div class="wrap">
       <h1 class="page-title">Experience</h1>
       <p class="lede">I&rsquo;m a full-stack engineer at GDi Solutions, working across the frontend, backend, database and GIS layers of a configurable Web GIS platform. I joined as a Junior Software Engineer in April 2024 and was promoted to Software Engineer I two years later. Since then I&rsquo;ve helped shape the platform&rsquo;s architecture: its Node.js backend, its authentication model and the foundations of its new codebase.</p>
@@ -67,7 +69,9 @@
             <li>Containerized platform services with Docker, making deployments consistent and repeatable across environments.</li>
             <li>Built an AI-assisted configuration generator in the configuration module on a self-hosted Llama model: it turns the user&rsquo;s request and a description of a valid configuration into a prompt, then automatically checks the result and fixes most errors and unfinished sections that could break the application. A configuration that took about an hour by hand now takes a few minutes, depending on the hardware hosting the model.</li>
             <li>Wrote a Python geoprocessing tool for server-side data export for a telecommunications client, and am now turning it into a universal, ArcPy-only export tool.</li>
-          </ul>
+            <li>Use AI in daily work and build tools that automate it, such as a git-flow helper that fetches every two hours and creates branches from Jira tickets following in-house rules.</li>
+            <li>Presented at <a href="https://gdi.net/sr/events-list/gdi-solutions-day-2026-beograd/">GDi Solutions Day</a>, the company&rsquo;s annual event, in 2024, 2025 and 2026.</li>
+          </ul><figure class="shot"><img src="images/gdi-solutions-day.webp" alt="Andrijana presenting a map application to an audience at GDi Solutions Day" width="830" height="667" loading="lazy" /><figcaption>GDi Solutions Day, 2024</figcaption></figure>
         </div>
       </article>
 
@@ -124,19 +128,23 @@
 
     </div>
   </section>
-</main>
 
+</main>
 <footer class="foot">
-  <div class="wrap">
-    <p class="say"><a class="mail" href="mailto:andrijana.mikovic00@gmail.com">andrijana.mikovic00@gmail.com</a></p>
-    <div class="links">
-      <a href="https://www.linkedin.com/in/andrijana-mikovic382/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/andrijanamikovic" target="_blank" rel="noopener">GitHub</a>
-      <a href="cv.html">CV</a>
+  <div class="inner">
+    <div class="foot-top">
+      <div class="foot-brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#fff"/><text x="16" y="22" text-anchor="middle" font-family="Satoshi,Arial" font-size="15" font-weight="700" fill="#000">AM</text></svg><div><strong>Andrijana Miković</strong>Full-stack software engineer</div></div>
+      <a class="btn blue" href="mailto:andrijana.mikovic00@gmail.com">Write to me</a>
     </div>
-    <small>© 2026 Andrijana Miković. Belgrade, Serbia.</small>
+    <nav aria-label="Footer">
+      <div><h2>Site</h2><ul><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><a href="ai.html">AI</a></li><li><a href="about.html">About me</a></li></ul></div>
+      <div><h2>Background</h2><ul><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="cv.html">CV</a></li></ul></div>
+      <div><h2>Elsewhere</h2><ul><li><a href="https://github.com/andrijanamikovic">GitHub</a></li><li><a href="https://www.linkedin.com/in/andrijana-mikovic382/">LinkedIn</a></li></ul></div>
+      <div><h2>Contact</h2><ul><li><a href="mailto:andrijana.mikovic00@gmail.com">andrijana.mikovic00@gmail.com</a></li><li>Belgrade, Serbia</li></ul></div>
+    </nav>
+    <p>2026 &copy; Andrijana Miković.</p>
   </div>
 </footer>
-<script src="assets/js/app.js?v=2"></script>
+<script src="assets/js/app.js?v=4"></script>
 </body>
 </html>
