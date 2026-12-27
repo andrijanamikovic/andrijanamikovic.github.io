@@ -1,6 +1,6 @@
 # Andrijana Miković — Portfolio
 
-**Live site:** [andrijanamikovic.github.io](https://andrijanamikovic.github.io)
+**Live site:** [andrijanamikovic.com](https://andrijanamikovic.com)
 
 ## About me
 

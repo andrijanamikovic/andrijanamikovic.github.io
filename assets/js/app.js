@@ -36,18 +36,18 @@
     'Can I see your CV?'
   ];
   var routes = [
-    [/\b(ai|llm|llama|claude|langchain|agent|automat)/i, 'ai.html'],
-    [/(project|github|built|build|app)\b|projects/i, 'projects.html'],
-    [/(experience|enterprise|client|gis|work|job)/i, 'experience.html'],
-    [/(cv|resume|r[ée]sum[ée])/i, 'cv.html'],
-    [/(study|studied|education|degree)/i, 'education.html'],
-    [/(who|about|you)/i, 'about.html']
+    [/\b(ai|llm|llama|claude|langchain|agent|automat)/i, '/ai'],
+    [/(project|github|built|build|app)\b|projects/i, '/projects'],
+    [/(experience|enterprise|client|gis|work|job)/i, '/experience'],
+    [/(cv|resume|r[ée]sum[ée])/i, '/cv'],
+    [/(study|studied|education|degree)/i, '/education'],
+    [/(who|about|you)/i, '/about']
   ];
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var q = input.value.trim() || out.textContent || prompts[0];
     var hit = routes.filter(function (r) { return r[0].test(q); })[0];
-    window.location.href = hit ? hit[1] : 'about.html';
+    window.location.href = hit ? hit[1] : '/about';
   });
   input.addEventListener('input', function () { form.classList.toggle('filled', input.value !== ''); });
 
